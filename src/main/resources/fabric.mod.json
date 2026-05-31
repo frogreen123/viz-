@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "vizclient",
+  "version": "1.0.0",
+  "name": "Viz Visuals",
+  "description": "Legit visual client for FunTime — HUD, FullBright, custom menu. No cheats.",
+  "authors": ["Viz"],
+  "license": "MIT",
+  "icon": "assets/vizclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.vizclient.core.VizClient"]
+  },
+  "mixins": ["vizclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

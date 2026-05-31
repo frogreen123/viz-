@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.vizclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "TitleScreenMixin",
+    "InGameHudMixin",
+    "GameRendererMixin",
+    "HeldItemRendererMixin",
+    "GameRendererAspectRatioMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "ChatScreenMixin",
+    "PlayerSkinProviderMixin",
+    "InGameHudRemovalMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
